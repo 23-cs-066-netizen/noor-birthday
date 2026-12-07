@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@300;400;500;600&family=Inter:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="aurora"><span></span><span></span><span></span></div>
+  <canvas id="stars"></canvas>
+  <div class="cursor" id="cursor"></div>
+  <canvas id="fireworks"></canvas>
+  <div class="grain"></div>
+  <div class="curtain" id="curtain"><span></span><span></span></div>
+  <div class="progress hidden" id="progress"></div>
+
+  <!-- COUNTDOWN -->
+  <section id="countdown-screen" class="screen">
+    <p class="eyebrow">A quiet countdown</p>
+    <h1 class="big-title">Something beautiful<br><em>begins at midnight</em></h1>
+    <div class="timer">
+      <div class="unit"><div class="num" id="days">00</div><span>Days</span></div>
+      <div class="sep"></div>
+      <div class="unit"><div class="num" id="hours">00</div><span>Hours</span></div>
+      <div class="sep"></div>
+      <div class="unit"><div class="num" id="minutes">00</div><span>Minutes</span></div>
+      <div class="sep"></div>
+      <div class="unit"><div class="num" id="seconds">00</div><span>Seconds</span></div>
+    </div>
+    <p class="eyebrow">10 . 12 . 2026</p>
+  </section>
+
+  <!-- PASSWORD -->
+  <section id="password-screen" class="screen hidden">
+    <p class="eyebrow">Private</p>
+    <h1 class="big-title">Only one person<br><em>holds the key</em></h1>
+    <div class="field" id="field">
+      <input type="password" id="password" placeholder="ENTER PASSWORD" autocomplete="off">
+      <span class="line"></span>
+    </div>
+    <button class="btn" id="unlock-btn"><span>Unlock</span></button>
+    <p class="error" id="error"></p>
+    <p class="hint hidden" id="hint">Hint: What's your name?</p>
+  </section>
+
+  <!-- MAIN -->
+  <main id="main" class="hidden">
+
+    <section class="hero">
+      <div class="hero-text obs">
+        <p class="eyebrow fade">Ten December</p>
+        <h1 class="split hero-l1" style="--base:.5s">Happy Birthday</h1>
+        <h1 class="name-line"><span>Noor</span></h1>
+        <p class="hero-sub fade" style="--d:1.6s">May this year bring you endless joy.</p>
+      </div>
+      <div class="arch obs">
+        <div class="inner"><img src="solo1.jpeg" alt=""></div>
+      </div>
+      <div class="scroll-line"><span></span></div>
+    </section>
+
+    <div class="marquee" data-items="Happy Birthday|Noor"><div class="track"></div></div>
+
+    <section class="message">
+      <p class="eyebrow">My Prayers For You</p>
+      <p class="words">May Allah keep you happy always, bless you with good health and peace, make every difficulty easy for you, and grant you success at every step. May Allah accept every lawful prayer of yours, write the best destiny for you, and fill your life with happiness and blessings. May He always keep you in His protection. Ameen, Summa Ameen.</p>
+    </section>
+
+    <section class="gallery">
+      <h2 class="sec-title split obs">Wishing you <em>joy</em></h2>
+      <div class="g-item g1 obs" data-speed="0.06">
+        <div class="rv"><img src="solo2.jpeg" alt=""></div>
+        <p class="cap">May every day of your life shine as bright as your smile.</p>
+      </div>
+      <div class="g-item g2 obs" data-speed="-0.05">
+        <div class="rv"><img src="solo3.jpeg" alt=""></div>
+        <p class="cap">May all your dreams come true, one by one.</p>
+      </div>
+    </section>
+
+    <div class="marquee rev" data-items="Health|Peace|Success"><div class="track"></div></div>
+
+    <section class="together">
+      <div class="tphoto obs">
+        <div class="rv"><img src="together.jpeg" alt=""></div>
+        <svg class="badge" viewBox="0 0 200 200">
+          <defs><path id="circ" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text font-family="Cormorant Garamond, serif" font-size="16" fill="#d9b779">
+            <textPath href="#circ" textLength="495" lengthAdjust="spacing">happy birthday - happy birthday - happy birthday -</textPath>
+          </text>
+        </svg>
+      </div>
+      <div class="ttext">
+        <h2 class="split obs">Always <em>blessed</em></h2>
+        <p class="fade obs" style="--d:.4s">May our bond stay strong and beautiful in every season of life, and may Allah keep you surrounded by love and barakah. Ameen.</p>
+      </div>
+    </section>
+
+    <section class="funny">
+      <h2 class="split obs">Keep <em>smiling.</em></h2>
+      <div class="fwrap obs">
+        <div class="rv"><img src="funny.jpeg" alt=""></div>
+      </div>
+      <p class="fade obs" style="--d:.6s">May laughter and happiness always find their way to you.</p>
+    </section>
+
+    <section class="ending">
+      <h2 class="split obs">Happy Birthday,<br><em>Noor.</em></h2>
+      <p class="fade obs" style="--d:.6s">May Allah bless you with a beautiful life. Ameen Summa Ameen.</p>
+      <button class="btn" id="more-fireworks"><span>Light up the sky</span></button>
+      <p class="foot">Made with love, only for SIS</p>
+    </section>
+
+</main>
+  <script src="script.js"></script>
+</body>
+</html>
